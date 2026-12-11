@@ -1,0 +1,23 @@
+schema: spec-driven
+
+context: |
+  Language: Spanish (es)
+  All OpenSpec artifacts use Spanish prose while retaining the normative
+  keywords SHALL and MUST.
+  Project: Programación para Mecatrónicos, Tarea 9.
+  Technology: C11, GCC/MinGW, ncurses-compatible TUI in the Windows console.
+  Games: local two-player Pong and chess.
+  Validation: compile with -Wall -Wextra -Wpedantic -Werror and run focused C tests.
+
+rules:
+  proposal:
+    - Include the professor's observable requirements and delivery artifacts.
+  specs:
+    - Use SHALL requirements and Given/When/Then scenarios.
+    - Describe behavior, controls, and visible results.
+  design:
+    - Document Windows/MinGW and ncurses runtime requirements.
+    - Keep game rules separate from terminal rendering.
+  tasks:
+    - Include focused tests for each game engine before TUI integration.
+    - Include build and interactive smoke checks for Windows.
