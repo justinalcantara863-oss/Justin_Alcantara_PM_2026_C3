@@ -25,4 +25,4 @@ La interfaz usa la biblioteca ncurses incluida con el MinGW de Code::Blocks inst
 
 ## Videos
 
-Los guiones estarán en `videos/`. Al publicar los videos, añade sus enlaces en `videos/ENLACES.md`.
+Graba dos videos explicativos de diez minutos como máximo y añade sus enlaces en `videos/ENLACES.md` cuando estén publicados.
