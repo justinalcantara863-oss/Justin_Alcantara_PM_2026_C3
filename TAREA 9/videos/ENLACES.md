@@ -1,8 +1,8 @@
 # Enlaces de entrega de videos
 
-La tarea requiere dos videos explicativos, cada uno de diez minutos como máximo, publicados en YouTube. Añade aquí los enlaces reales después de publicar:
+Videos explicativos de la Tarea 9, publicados en YouTube:
 
-- Ping Pong: pendiente de grabar y publicar.
-- Ajedrez: pendiente de grabar y publicar.
+- **Ping Pong en C:** https://youtu.be/o0K3G166jzU
+- **Ajedrez en C:** https://youtu.be/Ax_8Lcprppo
 
-Luego entrega ambos enlaces en el canal indicado por el profesor. No se colocan enlaces de ejemplo para evitar confundirlos con publicaciones reales.
+Enlaces listos para entregar en el canal indicado por el profesor.
